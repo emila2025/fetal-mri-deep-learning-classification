@@ -1,5 +1,5 @@
 # fetal-mri-deep-learning-classification
-Explainable 3D deep learning for classifying fetal brain MRI (FeTA) as neurotypical vs. spina bifida, with Grad-CAM and attention maps. ML4NEURO course project.
+Explainable 3D deep learning for classifying fetal brain MRI (FeTA) as neurotypical vs. spina bifida, with Grad-CAM and attention maps.
 
 ## Goal of the project
 
@@ -26,3 +26,6 @@ Classify fetal brain MRI scans as **neurotypical (NT, n = 34)** vs **spina bifid
 
 6. **Discussion**
    Check whether the model focuses on anatomically plausible regions or uses confounders (GA, site, surgery status, reconstruction method). Treat the results as exploratory because the cohort is small.
+
+   Final project on 'Machine Learning Applied to NeuroScience and Neuroimaging' course.
+   Work in Progress
